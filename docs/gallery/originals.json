@@ -1,0 +1,38 @@
+[
+  {
+    "camera": "01",
+    "photograph": "01 - Haven Brow.png",
+    "size": [
+      2560,
+      1440
+    ],
+    "sha256": "04f91ec5481ddcaf921513a55fb54e2f400ab5bf1d352b7d797456f1c7770ef0"
+  },
+  {
+    "camera": "10",
+    "photograph": "10 - Knapweed above the Channel.png",
+    "size": [
+      2560,
+      1920
+    ],
+    "sha256": "5a07b338225b7013f78530c154d433994b62c98a40437f9f3fbe2fd294bc657e"
+  },
+  {
+    "camera": "14",
+    "photograph": "14 - The shingle spit.png",
+    "size": [
+      2560,
+      1639
+    ],
+    "sha256": "16bb11a5cc11d8af0ad8316057c5fde85315470bc1d5146b22d754bb75c43602"
+  },
+  {
+    "camera": "12",
+    "photograph": "12 - Last light at Birling.png",
+    "size": [
+      2560,
+      1440
+    ],
+    "sha256": "da7704a7f4230e4239799d5492568a734af14d553bf77f6f480056e855da7b08"
+  }
+]
