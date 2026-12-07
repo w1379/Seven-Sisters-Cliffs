@@ -1,5 +1,7 @@
 # 七姐妹白崖 / The Chalk Coast
 
+[在作品官网观看静帧、短片与 360° 全景 · View the gallery](https://w1379.com/works/seven-sisters/)
+
 从英国东萨塞克斯的 Cuckmere 河口望向东岸，第一座白崖 Haven Brow 挡住大半视野。更远的几道崖面逐层变窄，最后在 Belle Tout 的塔影下没入海平线。这个 Blender 工程以英国环境署的激光雷达高程重建海岸，在同一片地形上拍摄崖顶、花丛、木丁坝和日落。
 
 [观看 24 秒定稿 · Birling Sunset Cut](https://github.com/w1379/Seven-Sisters-Cliffs/releases/download/v1.0.0/The-Chalk-Coast-Birling-Sunset-Cut.mp4) · [下载四幅 2K 原图](https://github.com/w1379/Seven-Sisters-Cliffs/releases/download/v1.0.0/DLSS5-stills-2K.zip)
